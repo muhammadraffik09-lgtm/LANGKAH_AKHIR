@@ -63,10 +63,9 @@ label start:
     n "Suara jalan tol perlahan menghilang, digantikan hembusan angin malam yang dingin dan dengung lampu neon stasiun."
     with dissolve
 
+label chapter_1:
     scene stasiun
-
-    
-
+  
     n "Tiba tiba rian terbangun di suatu tempat yang ia tidak kenali"
 
     n "Rian duduk menyandar di bangku besi panjang dengan jaket denim lusuh. Di samping kakinya tergeletak sebuah koper hitam."

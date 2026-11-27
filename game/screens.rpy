@@ -29,16 +29,37 @@ screen main_menu():
             action Start()
 
         textbutton "CONTINUE":
-            action ShowMenu("load")
+            action  ShowMenu("load")
 
         textbutton "CHAPTER SELECTION":
-            action NullAction()
+            action Show("chapter_selection")
 
         textbutton "SETTINGS":
             action ShowMenu("preferences")
 
         textbutton "QUIT":
             action Quit(confirm=True)
+
+screen chapter_selection():
+    tag menu
+    add "#1a1a1a"
+
+    vbox:
+        xalign 0.5
+        yalign 0.5
+        spacing 20
+
+        text "PILIH CHAPTER" size 40 color "#ffffff" xalign 0.5
+
+        textbutton "Prolog — Panggilan Tengah Malam" action [Hide("chapter_selection"), Jump("start")]
+        textbutton "Act 1: Kabut di Peron Kosong" action [Hide("chapter_selection"), Jump("chapter_1")]
+        textbutton "Act 2: Gema di Gerbong Kosong" action [Hide("chapter_selection"), Jump("chapter_2")]
+        textbutton "Act 3: Titik Balik" action [Hide("chapter_selection"), Jump("chapter_3")]
+        textbutton "Ending" action [Hide("chapter_selection"), Jump("ending")]
+        
+        
+        
+        textbutton "Kembali" action Return()
 
 
 transform posisi_kiri:

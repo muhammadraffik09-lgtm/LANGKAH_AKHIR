@@ -36,6 +36,9 @@ define config.has_sound = True
 define config.has_music = True
 define config.has_voice = True
 
+# Tambahkan baris ini di sini:
+define gui.activate_sound = "audio/click.ogg"
+
 ## Contoh pengaturan suara:
 # define config.sample_sound = "sample-sound.ogg"
 # define config.sample_voice = "sample-voice.ogg"
