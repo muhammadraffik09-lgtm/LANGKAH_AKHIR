@@ -35,6 +35,9 @@ init python:
         elif event == "slow_done" or event == "end":
             renpy.sound.stop()
 
+transform besar:
+    zoom 1.5
+
 define n = Character(None, callback=suara_ketik)
 label start:
 
@@ -70,26 +73,26 @@ label chapter_1:
 
     n "Rian duduk menyandar di bangku besi panjang dengan jaket denim lusuh. Di samping kakinya tergeletak sebuah koper hitam."
 
-    show boti at posisi_kiri onlayer characters
+    show rian at besar, posisi_kiri onlayer characters
     
     "Jam dua lewat..."
     "Sebentar. Ini peron berapa? Kok sepi banget?"
 
-    hide boti onlayer characters
+    hide rian onlayer characters
 
     n "Rian berdiri dan meregangkan bahunya yang kaku. Sejauh mata memandang, ujung peron di sebelah kiri dan kanan tertutup kabut putih tipis."
 
     n "Satu-satunya penanda yang menempel di tiang besi hanyalah papan seng tua bertuliskan angka 0."
 
-    show boti at posisi_kiri onlayer characters
+    show lar at besar, posisi_kiri onlayer characters
 
     "Stasiun Nol. Bagus. Jangan-jangan tadi aku ketiduran di bus terus diturunin di terminal antah-berantah."
 
-    hide boti onlayer characters
+    hide lar onlayer characters
 
     n "Rian mengamati sekelilingnya. Tidak ada petugas, tidak ada penumpang lain, bahkan suara kereta pun tidak terdengar."
 
-    show boti at posisi_kiri onlayer characters
+    show boti at besar, posisi_kiri onlayer characters
 
     r "Oke... daripada berdiri di sini terus, mending cari tahu dulu tempat ini."
 
@@ -110,11 +113,11 @@ label chapter_1:
 
             n "JALUR PULANG — MENUNGGU JADWAL"
 
-            show boti at posisi_kiri onlayer characters
+            show bingung at besar, posisi_kiri onlayer characters
 
             r "Sistem informasi macam apa ini. Nggak ada jam keberangkatan, nggak ada nama kota tujuan."
 
-            hide boti onlayer characters
+            hide bingung onlayer characters
 
         "Periksa saku jaket dan celana untuk mencari ponsel.":
 
@@ -127,53 +130,53 @@ label chapter_1:
 
             n "Ia mengeluarkan selembar tiket karton kusam tanpa tanggal dan nama stasiun asal."
 
-            show boti at posisi_kiri onlayer characters
+            show bejor at besar, posisi_kiri onlayer characters
 
             r "Kapan aku beli tiket kertas model begini? Perasaan tadi nyetir sendiri..."
 
-            hide boti onlayer characters
+            hide bejor onlayer characters
 
         "Langsung berjalan menuju pos loket di ujung cahaya.":
 
             n "Rian mengangkat koper hitamnya dan mulai berjalan menuju arah cahaya di ujung peron."
 
-            show boti at posisi_kiri onlayer characters
+            show napasr at besar, posisi_kiri onlayer characters
 
             r "Mudah-mudahan ada petugas yang bisa ditanyain."
 
-            hide boti onlayer characters
+            hide napasr onlayer characters
 
     n "Belum jauh Rian berjalan, terdengar suara langkah sepatu kulit yang teratur dari arah lorong."
 
     n "Seorang pria paruh baya berseragam petugas stasiun berwarna abu-abu tua berjalan menghampirinya sambil membawa papan klip kayu."
 
-    show laki at posisi_kanan onlayer characters
+    show s2 at besar, posisi_kanan onlayer characters
 
     p "Selamat malam, Mas. Kalau mencari kereta ekspres ke arah kota, jalurnya sudah tutup sejak tadi."
 
-    hide laki onlayer characters
+    hide s2 onlayer characters
 
-    show boti at posisi_kiri onlayer characters
+    show rians at besar, posisi_kiri onlayer characters
 
     r "Akhirnya ada orang."
 
     r "Pak, permisi mau tanya, ini daerah mana ya? Saya mau arah pulang ke kampung, tapi kayaknya salah ambil jalur."
 
-    hide boti onlayer characters
+    hide rians onlayer characters
 
-    show laki at posisi_kanan onlayer characters
+    show s9nn at besar, posisi_kanan onlayer characters
 
     p "Ini Stasiun 0. Transit sementara."
 
-    hide laki onlayer characters
+    hide s9nn onlayer characters
 
     n "Pak Seno melirik pergelangan tangan Rian yang sejak tadi beberapa kali diperiksa."
 
-    show laki at posisi_kanan onlayer characters
+    show s7 at besar, posisi_kanan onlayer characters
 
     p "Ngomong-ngomong, dari tadi saya perhatikan Mas sering sekali melirik jam tangan. Sedang dikejar jadwal rapat?"
 
-    hide laki onlayer characters
+    hide s7 onlayer characters
 
     menu:
 
@@ -184,19 +187,19 @@ label chapter_1:
 
             n "Pak Seno mengangguk kecil. Sudut bibirnya sedikit terangkat."
 
-            show laki at posisi_kanan onlayer characters
+            show s4 at besar, posisi_kanan onlayer characters
 
             p "Orang kota memang selalu berlari, bahkan saat sedang duduk menunggu."
 
             p "Padahal keretanya saja belum tentu datang lebih cepat."
 
-            hide laki onlayer characters
+            hide s4 onlayer characters
 
-            show boti at posisi_kiri onlayer characters
+            show bingung at besar, posisi_kiri onlayer characters
 
             r "Hehe... iya juga, Pak."
 
-            hide boti onlayer characters
+            hide bingung onlayer characters
 
         "Nggak juga, Pak. Cuma memastikan baterai jam saya masih jalan.":
 
@@ -204,71 +207,71 @@ label chapter_1:
 
             n "Pak Seno memperhatikan jam tangan Rian sejenak sebelum kembali menatapnya."
 
-            show laki at posisi_kanan onlayer characters
+            show s5 at besar, posisi_kanan onlayer characters
 
             p "Begitu. Silakan saja dicek, kalau memang masih bisa jalan."
 
-            hide laki onlayer characters
+            hide s5 onlayer characters
 
             n "Setelah mengatakan itu, Pak Seno kembali memperhatikan papan klip kayunya."
 
-            show boti at posisi_kiri onlayer characters
+            show bingung at besar, posisi_kiri onlayer characters
 
             r "Iya, Pak."
 
-            hide boti onlayer characters
+            hide bingung onlayer characters
 
         "Bapak petugas shift malam di sini? Sepi sekali stasiunnya.":
 
             $ father_bond += 1
 
-            show laki at posisi_kanan onlayer characters
+            show s5 at besar, posisi_kanan onlayer characters
 
             p "Memang tidak banyak penumpang yang turun di sini pada jam segini."
 
-            hide laki onlayer characters
+            hide s5 onlayer characters
 
-            show boti at posisi_kiri onlayer characters
+            show bingung at besar, posisi_kiri onlayer characters
 
             r "Pantas saja sepi banget."
 
-            hide boti onlayer characters
+            hide bingung onlayer characters
 
-            show laki at posisi_kanan onlayer characters
+            show s4 at besar, posisi_kanan onlayer characters
 
             p "Sudah biasa."
 
-            hide laki onlayer characters
+            hide s4 onlayer characters
 
-    show laki at posisi_kanan onlayer characters
+    show s7 at besar, posisi_kanan onlayer characters
 
     p "Silakan tunggu di ruang tunggu dekat mesin minuman kalau kedinginan."
 
     p "Kabut malam di peron tidak bagus untuk badan yang sedang capek."
 
-    hide laki onlayer characters
+    hide s7 onlayer characters
 
-    show boti at posisi_kiri onlayer characters
+    show lar at besar, posisi_kiri onlayer characters
 
     r "Oh, ada mesin minuman juga ternyata."
 
-    hide boti onlayer characters
+    hide lar onlayer characters
 
-    show laki at posisi_kanan onlayer characters
+    show s6 at posisi_kanan onlayer characters
 
     p "Ikuti lorong itu. Nanti juga terlihat."
 
-    hide laki onlayer characters
+    hide s6 onlayer characters
 
     n "Pak Seno merapikan papan klip kayunya, kemudian berjalan perlahan menuju pos loket."
 
     n "Rian memperhatikan punggung pria itu sejenak sebelum kembali mengangkat kopernya."
 
-    show boti at posisi_kiri onlayer characters
+    show santair at posisi_kiri onlayer characters
 
     r "Petugasnya agak aneh juga..."
 
-    hide boti onlayer characters
+    hide santair onlayer characters
 
     n "Dengan langkah perlahan, Rian mulai mengikuti arah lorong yang ditunjukkan Pak Seno."
 
