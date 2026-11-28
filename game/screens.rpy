@@ -62,6 +62,169 @@ screen chapter_selection():
         textbutton "Kembali" action Return()
 
 
+
+screen preferences():
+
+    tag menu
+
+    add "#111111"
+
+    frame:
+        xalign 0.5
+        yalign 0.5
+        xsize 1000
+        ysize 850
+        background "#1D1D1D"
+        padding (65, 45)
+
+        vbox:
+            xfill True
+            spacing 22
+
+            text "SETTINGS":
+                size 44
+                color "#FFFFFF"
+                xalign 0.5
+
+            text "LANGKAH TERAKHIR":
+                size 15
+                color "#777777"
+                xalign 0.5
+
+            null height 10
+
+            text "AUDIO":
+                size 23
+                color "#FFFFFF"
+
+            null height 5
+
+            hbox:
+                xfill True
+                ysize 45
+                spacing 30
+
+                text "Music Volume":
+                    size 20
+                    color "#CCCCCC"
+                    xsize 220
+                    yalign 0.5
+
+                bar:
+                    value Preference("music volume")
+                    xsize 550
+                    ysize 12
+                    yalign 0.5
+                    left_bar Solid("#AAAAAA")
+                    right_bar Solid("#444444")
+
+            hbox:
+                xfill True
+                ysize 45
+                spacing 30
+
+                text "Sound Volume":
+                    size 20
+                    color "#CCCCCC"
+                    xsize 220
+                    yalign 0.5
+
+                bar:
+                    value Preference("sound volume")
+                    xsize 550
+                    ysize 12
+                    yalign 0.5
+                    left_bar Solid("#AAAAAA")
+                    right_bar Solid("#444444")
+
+            null height 10
+
+            add Solid("#393939"):
+                xsize 870
+                ysize 1
+            text "DISPLAY":
+                size 23
+                color "#FFFFFF"
+
+            hbox:
+                spacing 15
+
+                textbutton "FULLSCREEN":
+                    action Preference("display", "fullscreen")
+                    text_size 18
+                    text_color "#AAAAAA"
+                    text_hover_color "#FFFFFF"
+                    background "#333333"
+                    hover_background "#505050"
+                    padding (25, 14)
+
+                textbutton "WINDOWED":
+                    action Preference("display", "window")
+                    text_size 18
+                    text_color "#AAAAAA"
+                    text_hover_color "#FFFFFF"
+                    background "#333333"
+                    hover_background "#505050"
+                    padding (25, 14)
+
+            null height 10
+
+            add Solid("#393939"):
+                xsize 870
+                ysize 1
+            text "GAMEPLAY":
+                size 23
+                color "#FFFFFF"
+
+            hbox:
+                xfill True
+                ysize 45
+                spacing 30
+
+                text "Text Speed":
+                    size 20
+                    color "#CCCCCC"
+                    xsize 220
+                    yalign 0.5
+
+                bar:
+                    value Preference("text speed")
+                    xsize 550
+                    ysize 12
+                    yalign 0.5
+                    left_bar Solid("#AAAAAA")
+                    right_bar Solid("#444444")
+
+            hbox:
+                spacing 20
+
+                text "Skip Unread Text":
+                    size 20
+                    color "#CCCCCC"
+                    yalign 0.5
+
+                textbutton "TOGGLE":
+                    action Preference("skip", "toggle")
+                    text_size 16
+                    text_color "#FFFFFF"
+                    background "#333333"
+                    hover_background "#505050"
+                    padding (18, 8)
+
+            null height 10
+
+            textbutton "BACK":
+                action ShowMenu("main_menu")
+                xalign 0.5
+                xsize 220
+                text_size 21
+                text_color "#FFFFFF"
+                text_hover_color "#BBBBBB"
+                background "#353535"
+                hover_background "#555555"
+                padding (15, 12)
+
+
 transform posisi_kiri:
     zoom 0.5
     xpos 230
