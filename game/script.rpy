@@ -19,6 +19,44 @@ image rumah_pagi = "images/background/rumah_pagi.png"
 image ruang_tamu = "images/background/ruang_tamu.png"
 image ibu = "images/character/ibu.png"
 
+# Rian
+image bejor = "images/rian/bejor.png"
+image rian1 = "images/rian/rian1.png"
+image rian2 = "images/rian/rian2.png"
+image rian3 = "images/rian/rian3.png"
+image rian4 = "images/rian/rian4.png"
+image rian6 = "images/rian/rian6.png"
+image rian7 = "images/rian/rian7.png"
+image rian8 = "images/rian/rian8.png"
+image rian9 = "images/rian/rian9.png"
+image rian10 = "images/rian/rian10.png"
+
+# Pak Seno
+image s1 = "images/pakseno/s1.png"
+image s2 = "images/pakseno/s2.png"
+image s3 = "images/pakseno/s3.png"
+image s4 = "images/pakseno/s4.png"
+image s5 = "images/pakseno/s5.png"
+image s6 = "images/pakseno/s6.png"
+image s7 = "images/pakseno/s7.png"
+image s8 = "images/pakseno/s8.png"
+image s9nn = "images/pakseno/s9nn.png"
+image s10s = "images/pakseno/s10s.png"
+
+# Gadis Payung Merah
+image gp01 = "images/Gadis berpayung merah/GP01.png"
+image gp02 = "images/Gadis berpayung merah/GP02.png"
+image gp03 = "images/Gadis berpayung merah/GP03.png"
+image gp04 = "images/Gadis berpayung merah/GP04.png"
+image gp05 = "images/Gadis berpayung merah/GP05.png"
+image gp06 = "images/Gadis berpayung merah/GP06.png"
+image gp07 = "images/Gadis berpayung merah/GP07.png"
+image gp08 = "images/Gadis berpayung merah/GP08.png"
+image gp09 = "images/Gadis berpayung merah/GP09.png"
+image gp10 = "images/Gadis berpayung merah/GP10.png"
+image gp11 = "images/Gadis berpayung merah/GP11.png"
+image gp12 = "images/Gadis berpayung merah/GP12.png"
+
 # Character Position
 transform posisi_kiri:
     zoom 0.5
@@ -143,9 +181,6 @@ label bab_1:
     i "Nggak ada apa-apa, Nak. Ibu cuma kepikiran saja. Sudah hampir setahun kamu nggak pulang. Kapan kamu ada libur barang dua hari?"
 
     play sound "audio/Kertas_remuk.mp3"
-    
-
-    play sound "audio/Kertas_remuk.mp3"
     n "Terdengar suara kertas diremas pelan—amplop pemberitahuan kontrak kerja yang tidak diperpanjang."
 
     r "Bu, kan Rian sudah bilang bulan lalu. Di sini lagi masa penyesuaian proyek besar. Kalau Rian pulang sekarang tanpa bawa hasil apa-apa, mau ditaruh di mana muka Rian? Ibu tunggu saja sampai urusan di sini beres, jangan telepon terus nanyain kapan pulang."
@@ -153,7 +188,7 @@ label bab_1:
     n "Hening selama tiga detik di seberang telepon. Hanya terdengar tarikan napas pelan."
 
     i "Iya, Yan. Maaf ganggu waktumu. Jangan lupa makan malam, ya."
-    play sound "audio/telepon_terputus.mp3" 
+    play sound "audio/telepon_terputus.mp3"
     n "Sambungan telepon terputus. Suara dengung hening memenuhi ruangan. Terdengar langkah kaki tergesa-gesa, ritsleting koper ditarik cepat, lalu pintu kamar ditutup rapat."
 
     r "Sial... kenapa aku ngomong kayak gitu barusan."
@@ -169,30 +204,30 @@ label bab_1:
 
     n "Rian duduk menyandar di bangku besi panjang dengan jaket denim lusuh. Di samping kakinya tergeletak sebuah koper hitam."
 
-    show boti at posisi_kiri onlayer characters
+    show rian8 at posisi_kiri onlayer characters
     
     "Jam dua lewat..."
     "Sebentar. Ini peron berapa? Kok sepi banget?"
 
-    hide boti onlayer characters
+    hide rian8 onlayer characters
 
     n "Rian berdiri dan meregangkan bahunya yang kaku. Sejauh mata memandang, ujung peron di sebelah kiri dan kanan tertutup kabut putih tipis."
 
     n "Satu-satunya penanda yang menempel di tiang besi hanyalah papan seng tua bertuliskan angka 0."
 
-    show boti at posisi_kiri onlayer characters
+    show rian10 at posisi_kiri onlayer characters
 
     "Stasiun Nol. Bagus. Jangan-jangan tadi aku ketiduran di bus terus diturunin di terminal antah-berantah."
 
-    hide boti onlayer characters
+    hide rian10 onlayer characters
 
     n "Rian mengamati sekelilingnya. Tidak ada petugas, tidak ada penumpang lain, bahkan suara kereta pun tidak terdengar."
 
-    show boti at posisi_kiri onlayer characters
+    show rian4 at posisi_kiri onlayer characters
 
     r "Oke... daripada berdiri di sini terus, mending cari tahu dulu tempat ini."
 
-    hide boti onlayer characters
+    hide rian4 onlayer characters
 
     menu:
 
@@ -209,11 +244,11 @@ label bab_1:
 
             n "JALUR PULANG — MENUNGGU JADWAL"
 
-            show boti at posisi_kiri onlayer characters
+            show rian1 at posisi_kiri onlayer characters
 
             r "Sistem informasi macam apa ini. Nggak ada jam keberangkatan, nggak ada nama kota tujuan."
 
-            hide boti onlayer characters
+            hide rian1 onlayer characters
 
         "Periksa saku jaket dan celana untuk mencari ponsel.":
 
@@ -227,53 +262,53 @@ label bab_1:
             play sound "audio/Kertas_remuk.mp3"
             n "Ia mengeluarkan selembar tiket karton kusam tanpa tanggal dan nama stasiun asal."
 
-            show boti at posisi_kiri onlayer characters
+            show bejor at posisi_kiri onlayer characters
 
             r "Kapan aku beli tiket kertas model begini? Perasaan tadi nyetir sendiri..."
 
-            hide boti onlayer characters
+            hide bejor onlayer characters
 
         "Langsung berjalan menuju pos loket di ujung cahaya.":
 
             n "Rian mengangkat koper hitamnya dan mulai berjalan menuju arah cahaya di ujung peron."
 
-            show boti at posisi_kiri onlayer characters
+            show rian4 at posisi_kiri onlayer characters
 
             r "Mudah-mudahan ada petugas yang bisa ditanyain."
 
-            hide boti onlayer characters
+            hide rian4 onlayer characters
 
     n "Belum jauh Rian berjalan, terdengar suara langkah sepatu kulit yang teratur dari arah lorong."
 
     n "Seorang pria paruh baya berseragam petugas stasiun berwarna abu-abu tua berjalan menghampirinya sambil membawa papan klip kayu."
 
-    show laki at posisi_kanan onlayer characters
+    show s2 at posisi_kanan onlayer characters
 
     p "Selamat malam, Mas. Kalau mencari kereta ekspres ke arah kota, jalurnya sudah tutup sejak tadi."
 
-    hide laki onlayer characters
+    hide s2 onlayer characters
 
-    show boti at posisi_kiri onlayer characters
+    show rian1 at posisi_kiri onlayer characters
 
     r "Akhirnya ada orang."
 
     r "Pak, permisi mau tanya, ini daerah mana ya? Saya mau arah pulang ke kampung, tapi kayaknya salah ambil jalur."
 
-    hide boti onlayer characters
+    hide rian1 onlayer characters
 
-    show laki at posisi_kanan onlayer characters
+    show s9nn at posisi_kanan onlayer characters
 
     p "Ini Stasiun 0. Transit sementara."
 
-    hide laki onlayer characters
+    hide s9nn onlayer characters
 
     n "Pak Seno melirik pergelangan tangan Rian yang sejak tadi beberapa kali diperiksa."
 
-    show laki at posisi_kanan onlayer characters
+    show s1 at posisi_kanan onlayer characters
 
     p "Ngomong-ngomong, dari tadi saya perhatikan Mas sering sekali melirik jam tangan. Sedang dikejar jadwal rapat?"
 
-    hide laki onlayer characters
+    hide s1 onlayer characters
 
     menu:
 
@@ -284,19 +319,19 @@ label bab_1:
 
             n "Pak Seno mengangguk kecil. Sudut bibirnya sedikit terangkat."
 
-            show laki at posisi_kanan onlayer characters
+            show s2 at posisi_kanan onlayer characters
 
             p "Orang kota memang selalu berlari, bahkan saat sedang duduk menunggu."
 
             p "Padahal keretanya saja belum tentu datang lebih cepat."
 
-            hide laki onlayer characters
+            hide s2 onlayer characters
 
-            show boti at posisi_kiri onlayer characters
+            show rian1 at posisi_kiri onlayer characters
 
             r "Hehe... iya juga, Pak."
 
-            hide boti onlayer characters
+            hide rian1 onlayer characters
 
         "Nggak juga, Pak. Cuma memastikan baterai jam saya masih jalan.":
 
@@ -304,19 +339,19 @@ label bab_1:
 
             n "Pak Seno memperhatikan jam tangan Rian sejenak sebelum kembali menatapnya."
 
-            show laki at posisi_kanan onlayer characters
+            show s1 at posisi_kanan onlayer characters
 
             p "Begitu. Silakan saja dicek, kalau memang masih bisa jalan."
 
-            hide laki onlayer characters
+            hide s1 onlayer characters
 
             n "Setelah mengatakan itu, Pak Seno kembali memperhatikan papan klip kayunya."
 
-            show boti at posisi_kiri onlayer characters
+            show rian1 at posisi_kiri onlayer characters
 
             r "Iya, Pak."
 
-            hide boti onlayer characters
+            hide rian1 onlayer characters
 
             call game_over("Rian memilih menutupi kegelisahannya dengan kebohongan kecil. Pak Seno menyadari bahwa Rian tidak ingin terbuka kepadanya. Kesempatan untuk memahami Stasiun Nol pun terlewatkan.")
 
@@ -324,53 +359,53 @@ label bab_1:
 
             $ father_bond += 1
 
-            show laki at posisi_kanan onlayer characters
+            show s2 at posisi_kanan onlayer characters
 
             p "Memang tidak banyak penumpang yang turun di sini pada jam segini."
 
-            hide laki onlayer characters
+            hide s2 onlayer characters
 
-            show boti at posisi_kiri onlayer characters
+            show rian1 at posisi_kiri onlayer characters
 
             r "Pantas saja sepi banget."
 
-            hide boti onlayer characters
+            hide rian1 onlayer characters
 
-            show laki at posisi_kanan onlayer characters
+            show s2 at posisi_kanan onlayer characters
 
             p "Sudah biasa."
 
-            hide laki onlayer characters
+            hide s2 onlayer characters
 
-    show laki at posisi_kanan onlayer characters
+    show s7 at posisi_kanan onlayer characters
 
     p "Silakan tunggu di ruang tunggu dekat mesin minuman kalau kedinginan."
 
     p "Kabut malam di peron tidak bagus untuk badan yang sedang capek."
 
-    hide laki onlayer characters
+    hide s7 onlayer characters
 
-    show boti at posisi_kiri onlayer characters
+    show rian10 at posisi_kiri onlayer characters
 
     r "Oh, ada mesin minuman juga ternyata."
 
-    hide boti onlayer characters
+    hide rian10 onlayer characters
 
-    show laki at posisi_kanan onlayer characters
+    show s6 at posisi_kanan onlayer characters
 
     p "Ikuti lorong itu. Nanti juga terlihat."
 
-    hide laki onlayer characters
+    hide s6 onlayer characters
 
     n "Pak Seno merapikan papan klip kayunya, kemudian berjalan perlahan menuju pos loket."
 
     n "Rian memperhatikan punggung pria itu sejenak sebelum kembali mengangkat kopernya."
 
-    show boti at posisi_kiri onlayer characters
+    show rian4 at posisi_kiri onlayer characters
 
     r "Petugasnya agak aneh juga..."
 
-    hide boti onlayer characters
+    hide rian4 onlayer characters
 
     n "Dengan langkah perlahan, Rian mulai mengikuti arah lorong yang ditunjukkan Pak Seno."
 
@@ -394,13 +429,13 @@ label bab_2:
 
     n "Tidak ada penumpang lain di sana."
 
-    show boti at posisi_kiri onlayer characters
+    show rian1 at posisi_kiri onlayer characters
 
     r "Ruang tunggu, ya..."
 
     r "Setidaknya di sini lebih terang daripada peron tadi."
 
-    hide boti onlayer characters
+    hide rian1 onlayer characters
 
     n "Rian meletakkan kopernya di samping kursi, kemudian duduk untuk beristirahat."
 
@@ -408,29 +443,29 @@ label bab_2:
 
     if elak_jam:
 
-        show boti at posisi_kiri onlayer characters
+        show rian8 at posisi_kiri onlayer characters
 
         r "Dari tadi jam ini rasanya nggak berubah."
 
-        hide boti onlayer characters
+        hide rian8 onlayer characters
 
     else:
 
-        show boti at posisi_kiri onlayer characters
+        show rian8 at posisi_kiri onlayer characters
 
         r "Jam dua lewat tujuh belas..."
 
-        hide boti onlayer characters
+        hide rian8 onlayer characters
 
     n "Jarum jam menunjukkan pukul 02.17."
 
     n "Rian mencoba memeriksa ponselnya, tetapi benda itu tidak ditemukan."
 
-    show boti at posisi_kiri onlayer characters
+    show rian6 at posisi_kiri onlayer characters
 
     r "Ponsel juga nggak ada. Sebenarnya tadi aku bawa atau nggak, sih?"
 
-    hide boti onlayer characters
+    hide rian6 onlayer characters
 
     n "Ia kemudian memperhatikan mesin minuman yang berada di seberang kursi."
 
@@ -442,11 +477,11 @@ label bab_2:
 
             n "Beberapa pilihan minuman terpampang di balik kaca."
 
-            show boti at posisi_kiri onlayer characters
+            show rian4 at posisi_kiri onlayer characters
 
             r "Lumayan. Siapa tahu bisa buat menghangatkan badan."
 
-            hide boti onlayer characters
+            hide rian4 onlayer characters
 
             n "Rian mencoba memasukkan uang ke mesin tersebut."
 
@@ -454,11 +489,11 @@ label bab_2:
 
             n "\"SILAKAN MASUKKAN TIKET ANDA.\""
 
-            show boti at posisi_kiri onlayer characters
+            show bejor at posisi_kiri onlayer characters
 
             r "Tiket? Mesin minuman sekarang pakai tiket?"
 
-            hide boti onlayer characters
+            hide bejor onlayer characters
 
         "Memeriksa koper dan barang bawaan.":
 
@@ -466,21 +501,21 @@ label bab_2:
 
             n "Ia memeriksa beberapa pakaian dan dokumen pekerjaan yang tersimpan di dalam."
 
-            show boti at posisi_kiri onlayer characters
+            show rian1 at posisi_kiri onlayer characters
 
             r "Semua masih ada..."
 
-            hide boti onlayer characters
+            hide rian1 onlayer characters
 
             n "Di antara barang-barang tersebut, Rian menemukan sebuah foto lama."
 
             n "Foto dirinya bersama kedua orang tuanya."
 
-            show boti at posisi_kiri onlayer characters
+            show rian1 at posisi_kiri onlayer characters
 
             r "Sudah lama banget..."
 
-            hide boti onlayer characters
+            hide rian1 onlayer characters
 
             $ memory += 1
 
@@ -490,11 +525,11 @@ label bab_2:
 
             n "Ia memejamkan mata sejenak, berharap bisa mengumpulkan tenaga."
 
-            show boti at posisi_kiri onlayer characters
+            show rian9 at posisi_kiri onlayer characters
 
             r "Sebentar saja. Badan gue capek banget."
 
-            hide boti onlayer characters
+            hide rian9 onlayer characters
 
             n "Namun, suara langkah kaki dari arah pintu membuatnya kembali membuka mata."
 
@@ -504,47 +539,57 @@ label bab_2:
 
     n "Seorang gadis berdiri di dekat pintu. Ia mengenakan pakaian sederhana dan membawa sebuah payung berwarna merah."
 
-    show boti at posisi_kiri onlayer characters
+    show rian2 at posisi_kiri onlayer characters
 
     r "Eh... siapa lagi ini?"
 
-    hide boti onlayer characters
+    hide rian2 onlayer characters
 
     n "Gadis itu berjalan mendekati mesin minuman."
 
     n "Ia berdiri beberapa saat, kemudian menoleh ke arah Rian."
 
+    show gp03 at posisi_kanan onlayer characters
     g "Kamu sedang menunggu kereta?"
+    hide gp03 onlayer characters
 
-    show boti at posisi_kiri onlayer characters
+    show rian2 at posisi_kiri onlayer characters
 
     r "Iya. Memangnya ada kereta yang lewat di sini?"
 
-    hide boti onlayer characters
+    hide rian2 onlayer characters
 
+    show gp05 at posisi_kanan onlayer characters
     g "Ada."
+    hide gp05 onlayer characters
 
+    show gp06 at posisi_kanan onlayer characters
     g "Tapi kereta itu tidak datang untuk semua orang."
+    hide gp06 onlayer characters
 
-    show boti at posisi_kiri onlayer characters
+    show rian6 at posisi_kiri onlayer characters
 
     r "Maksudnya gimana?"
 
-    hide boti onlayer characters
+    hide rian6 onlayer characters
 
     n "Gadis itu tidak langsung menjawab."
 
     n "Ia justru memperhatikan koper hitam di samping Rian."
 
+    show gp05 at posisi_kanan onlayer characters
     g "Kamu mau pulang?"
+    hide gp05 onlayer characters
 
-    show boti at posisi_kiri onlayer characters
+    show rian6 at posisi_kiri onlayer characters
 
     r "Iya. Kenapa?"
 
-    hide boti onlayer characters
+    hide rian6 onlayer characters
 
+    show gp02 at posisi_kanan onlayer characters
     g "Sudah lama?"
+    hide gp02 onlayer characters
 
     n "Rian terdiam sejenak."
 
@@ -554,39 +599,45 @@ label bab_2:
 
             $ honesty += 1
 
-            show boti at posisi_kiri onlayer characters
+            show rian1 at posisi_kiri onlayer characters
 
             r "Hampir setahun."
 
             r "Aku memang belum sempat pulang."
 
-            hide boti onlayer characters
+            hide rian1 onlayer characters
 
+            show gp06 at posisi_kanan onlayer characters
             g "Pasti ada yang menunggu."
+            hide gp06 onlayer characters
 
-            show boti at posisi_kiri onlayer characters
+            show rian1 at posisi_kiri onlayer characters
 
             r "Mungkin."
 
-            hide boti onlayer characters
+            hide rian1 onlayer characters
 
         "Bukan urusan kamu.":
 
             n "Rian menjawab dengan nada sedikit ketus."
 
+            show gp11 at posisi_kanan onlayer characters
             g "Oh, begitu."
+            hide gp11 onlayer characters
 
             n "Gadis itu terdiam. Ia kemudian berdiri dan mengambil payung merahnya."
 
+            show gp11 at posisi_kanan onlayer characters
             g "Kalau begitu, sepertinya aku tidak perlu membantumu."
+            hide gp11 onlayer characters
 
             n "Gadis itu berjalan menuju pintu keluar."
 
-            show boti at posisi_kiri onlayer characters
+            show rian4 at posisi_kiri onlayer characters
 
             r "Tunggu, maksudku..."
 
-            hide boti onlayer characters
+            hide rian4 onlayer characters
 
             n "Namun, gadis itu sudah menghilang."
 
@@ -594,51 +645,65 @@ label bab_2:
 
         "Kenapa kamu banyak bertanya?":
 
-            show boti at posisi_kiri onlayer characters
+            show rian6 at posisi_kiri onlayer characters
 
             r "Dari tadi kamu nanya terus. Memangnya kenapa?"
 
-            hide boti onlayer characters
+            hide rian6 onlayer characters
 
+            show gp05 at posisi_kanan onlayer characters
             g "Tidak apa-apa."
+            hide gp05 onlayer characters
 
+            show gp03 at posisi_kanan onlayer characters
             g "Aku hanya penasaran dengan orang yang datang membawa koper."
+            hide gp03 onlayer characters
 
     n "Gadis itu kemudian duduk di kursi yang tidak jauh dari Rian."
 
     n "Payung merahnya diletakkan di samping kursi."
 
+    show gp05 at posisi_kanan onlayer characters
     g "Namaku tidak terlalu penting di tempat ini."
+    hide gp05 onlayer characters
 
-    show boti at posisi_kiri onlayer characters
+    show rian9 at posisi_kiri onlayer characters
 
     r "Terus aku harus manggil kamu apa?"
 
-    hide boti onlayer characters
+    hide rian9 onlayer characters
 
+    show gp03 at posisi_kanan onlayer characters
     g "Panggil saja aku Gadis Payung Merah."
+    hide gp03 onlayer characters
 
-    show boti at posisi_kiri onlayer characters
+    show rian1 at posisi_kiri onlayer characters
 
     r "Nama yang aneh."
 
-    hide boti onlayer characters
+    hide rian1 onlayer characters
 
+    show gp05 at posisi_kanan onlayer characters
     g "Mungkin."
+    hide gp05 onlayer characters
 
     n "Keduanya terdiam beberapa saat."
 
     n "Suara dengung mesin minuman menjadi satu-satunya suara yang terdengar."
 
+    show gp02 at posisi_kanan onlayer characters
     g "Boleh aku bertanya satu hal lagi?"
+    hide gp02 onlayer characters
 
-    show boti at posisi_kiri onlayer characters
+    show rian1 at posisi_kiri onlayer characters
 
     r "Apa lagi?"
 
-    hide boti onlayer characters
+    hide rian1 onlayer characters
 
+    show gp02 at posisi_kanan onlayer characters
     g "Kalau kamu bisa kembali ke satu tempat, tempat mana yang ingin kamu datangi?"
+    hide gp02 onlayer characters
 
     menu:
 
@@ -648,73 +713,85 @@ label bab_2:
 
             n "Rian teringat percakapan teleponnya dengan Ibu sebelum perjalanan."
 
-            show boti at posisi_kiri onlayer characters
+            show rian6 at posisi_kiri onlayer characters
 
             r "Rumah."
 
             r "Ada seseorang yang belum sempat aku temui."
 
-            hide boti onlayer characters
+            hide rian6 onlayer characters
 
+            show gp02 at posisi_kanan onlayer characters
             g "Seseorang yang sedang menunggumu?"
+            hide gp02 onlayer characters
 
-            show boti at posisi_kiri onlayer characters
+            show rian1 at posisi_kiri onlayer characters
 
             r "Iya."
 
-            hide boti onlayer characters
+            hide rian1 onlayer characters
 
+            show gp06 at posisi_kanan onlayer characters
             g "Kalau begitu, jangan membuatnya menunggu terlalu lama."
+            hide gp06 onlayer characters
 
         "Aku ingin kembali ke masa lalu.":
 
             $ memory += 2
 
-            show boti at posisi_kiri onlayer characters
+            show rian1 at posisi_kiri onlayer characters
 
             r "Mungkin aku ingin kembali ke masa ketika semuanya masih terasa sederhana."
 
-            hide boti onlayer characters
+            hide rian1 onlayer characters
 
+            show gp02 at posisi_kanan onlayer characters
             g "Apa kamu yakin semuanya lebih baik saat itu?"
+            hide gp02 onlayer characters
 
-            show boti at posisi_kiri onlayer characters
+            show rian1 at posisi_kiri onlayer characters
 
             r "Setidaknya aku nggak harus memikirkan banyak hal."
 
-            hide boti onlayer characters
+            hide rian1 onlayer characters
 
         "Tidak ada. Aku hanya ingin menyelesaikan urusanku.":
 
             $ honesty += 1
 
-            show boti at posisi_kiri onlayer characters
+            show rian1 at posisi_kiri onlayer characters
 
             r "Nggak ada."
 
             r "Aku cuma ingin menyelesaikan urusanku, setelah itu semuanya selesai."
 
-            hide boti onlayer characters
+            hide rian1 onlayer characters
 
+            show gp05 at posisi_kanan onlayer characters
             g "Kamu terdengar sangat yakin."
+            hide gp05 onlayer characters
 
-            show boti at posisi_kiri onlayer characters
+            show rian1 at posisi_kiri onlayer characters
 
             r "Memang harus begitu."
 
-            hide boti onlayer characters
+            hide rian1 onlayer characters
 
     n "Gadis itu menatap jam dinding yang berada di atas mesin minuman."
 
+    show gp02 at posisi_kanan onlayer characters
     g "Waktunya hampir tiba."
+    hide gp02 onlayer characters
 
-    show boti at posisi_kiri onlayer characters
+    show rian8 at posisi_kiri onlayer characters
 
     r "Waktu untuk apa?"
 
-    hide boti onlayer characters
+    hide rian8 onlayer characters
 
+    show gp02 at posisi_kanan onlayer characters
     g "Kereta berikutnya."
+    hide gp02 onlayer characters
 
     n "Tiba-tiba, mesin minuman mengeluarkan bunyi pendek."
 
@@ -724,19 +801,25 @@ label bab_2:
 
     n "Gadis itu berdiri dan mengambil tiket tersebut."
 
+    show gp09 at posisi_kanan onlayer characters
     g "Sepertinya ini milikmu."
+    hide gp09 onlayer characters
 
     n "Ia meletakkan tiket itu di atas kursi dekat Rian."
 
-    show boti at posisi_kiri onlayer characters
+    show bejor at posisi_kiri onlayer characters
 
     r "Tunggu. Aku nggak pesan apa-apa."
 
-    hide boti onlayer characters
+    hide bejor onlayer characters
 
+    show gp05 at posisi_kanan onlayer characters
     g "Aku tahu."
+    hide gp05 onlayer characters
 
+    show gp04 at posisi_kanan onlayer characters
     g "Tapi kamu tetap harus membawanya."
+    hide gp04 onlayer characters
 
     n "Rian mengambil tiket tersebut dan memperhatikan tulisan yang tercetak di permukaannya."
 
@@ -744,43 +827,53 @@ label bab_2:
 
     n "\"TUJUAN DITENTUKAN OLEH PENUMPANG\""
 
-    show boti at posisi_kiri onlayer characters
+    show bejor at posisi_kiri onlayer characters
 
     r "Ini tiket apa sebenarnya?"
 
-    hide boti onlayer characters
+    hide bejor onlayer characters
 
+    show gp04 at posisi_kanan onlayer characters
     g "Tiket untuk perjalananmu."
+    hide gp04 onlayer characters
 
     n "Gadis itu mengambil payung merahnya."
 
+    show gp10 at posisi_kanan onlayer characters
     g "Kalau sudah siap, pergilah ke peron."
+    hide gp10 onlayer characters
 
-    show boti at posisi_kiri onlayer characters
+    show rian1 at posisi_kiri onlayer characters
 
     r "Tunggu! Aku masih punya banyak pertanyaan!"
 
-    hide boti onlayer characters
+    hide rian1 onlayer characters
 
     n "Gadis itu berjalan menuju pintu keluar."
 
+    show gp10 at posisi_kanan onlayer characters
     g "Kamu akan menemukan jawabannya nanti."
+    hide gp10 onlayer characters
 
     n "Sebelum menghilang, gadis itu sempat menoleh."
 
+    show gp04 at posisi_kanan onlayer characters
     g "Dan satu hal lagi."
+    hide gp04 onlayer characters
 
+    show gp06 at posisi_kanan onlayer characters
     g "Jangan lupa alasan kamu ingin pulang."
+    hide gp06 onlayer characters
 
     n "Gadis itu menghilang di balik pintu."
 
     n "Rian kembali melihat tiket yang berada di tangannya."
 
-    show boti at posisi_kiri onlayer characters
+    show bejor at posisi_kiri onlayer characters
 
     r "Apa sebenarnya tempat ini..."
 
-    hide boti onlayer characters
+    hide bejor onlayer characters
 
     n "Dari pengeras suara terdengar pengumuman."
 
@@ -824,13 +917,13 @@ label bab_3:
 
     n "Hanya ada beberapa bangku kayu, lampu kuning redup, dan sebuah papan besar bertuliskan angka 1."
 
-    show boti at posisi_kiri onlayer characters
+    show rian9 at posisi_kiri onlayer characters
 
     r "Peron satu..."
 
     r "Tadi aku masih di Stasiun 0, kan?"
 
-    hide boti onlayer characters
+    hide rian9 onlayer characters
 
     n "Rian memeriksa tiket yang diberikan Gadis Payung Merah."
 
@@ -838,67 +931,67 @@ label bab_3:
 
     n "\"01\""
 
-    show boti at posisi_kiri onlayer characters
+    show bejor at posisi_kiri onlayer characters
 
     r "Angka satu lagi?"
 
-    hide boti onlayer characters
+    hide bejor onlayer characters
 
     n "Tiba-tiba terdengar suara seseorang dari belakang."
 
     p "Akhirnya sampai juga, Mas."
 
-    show laki at posisi_kanan onlayer characters
+    show s6 at posisi_kanan onlayer characters
 
     p "Bagaimana? Sudah menemukan ruang tunggunya?"
 
-    hide laki onlayer characters
+    hide s6 onlayer characters
 
-    show boti at posisi_kiri onlayer characters
+    show rian1 at posisi_kiri onlayer characters
 
     r "Pak Seno?"
 
     r "Bapak dari tadi ada di sini?"
 
-    hide boti onlayer characters
+    hide rian1 onlayer characters
 
-    show laki at posisi_kanan onlayer characters
+    show s2 at posisi_kanan onlayer characters
 
     p "Saya memang bertugas di stasiun ini."
 
     p "Tapi sepertinya Mas masih punya banyak pertanyaan."
 
-    hide laki onlayer characters
+    hide s2 onlayer characters
 
-    show boti at posisi_kiri onlayer characters
+    show rian1 at posisi_kiri onlayer characters
 
     r "Jelas, Pak. Saya bahkan belum tahu sebenarnya tempat ini apa."
 
-    hide boti onlayer characters
+    hide rian1 onlayer characters
 
-    show laki at posisi_kanan onlayer characters
+    show s2 at posisi_kanan onlayer characters
 
     p "Tidak semua hal bisa dijelaskan sekaligus."
 
     p "Kadang seseorang harus melihat sendiri sebelum bisa memahami."
 
-    hide laki onlayer characters
+    hide s2 onlayer characters
 
     n "Pak Seno menunjuk sebuah bangku kayu di dekat papan jadwal."
 
     p "Duduklah sebentar. Keretanya belum datang."
 
-    show boti at posisi_kiri onlayer characters
+    show rian9 at posisi_kiri onlayer characters
 
     r "Bukannya tadi ada pengumuman kalau kereta segera tiba?"
 
-    hide boti onlayer characters
+    hide rian9 onlayer characters
 
-    show laki at posisi_kanan onlayer characters
+    show s7 at posisi_kanan onlayer characters
 
     p "Segera bukan berarti sekarang."
 
-    hide laki onlayer characters
+    hide s7 onlayer characters
 
     n "Rian akhirnya duduk."
 
@@ -919,13 +1012,13 @@ label bab_3:
 
             n "Foto itu memperlihatkan dirinya ketika masih muda, berdiri di antara Ayah dan Ibu."
 
-            show boti at posisi_kiri onlayer characters
+            show rian4 at posisi_kiri onlayer characters
 
             r "Foto ini..."
 
             r "Sudah lama sekali aku nggak melihatnya."
 
-            hide boti onlayer characters
+            hide rian4 onlayer characters
 
             if mother_bond >= 2:
 
@@ -933,11 +1026,11 @@ label bab_3:
 
                 n "Ia kembali teringat percakapan telepon mereka."
 
-                show boti at posisi_kiri onlayer characters
+                show rian6 at posisi_kiri onlayer characters
 
                 r "Ibu pasti masih menyimpan foto yang sama."
 
-                hide boti onlayer characters
+                hide rian6 onlayer characters
 
             else:
 
@@ -955,13 +1048,13 @@ label bab_3:
 
             n "\"PEMBERITAHUAN BERAKHIRNYA MASA KONTRAK KERJA\""
 
-            show boti at posisi_kiri onlayer characters
+            show rian6 at posisi_kiri onlayer characters
 
             r "Ini..."
 
             r "Surat yang tadi ada di kamar."
 
-            hide boti onlayer characters
+            hide rian6 onlayer characters
 
             n "Rian membaca surat itu sekali lagi."
 
@@ -975,17 +1068,17 @@ label bab_3:
 
             n "Bentuknya sederhana, dengan tali kulit yang sudah mulai mengelupas."
 
-            show boti at posisi_kiri onlayer characters
+            show rian8 at posisi_kiri onlayer characters
 
             r "Jam tangan siapa ini?"
 
-            hide boti onlayer characters
+            hide rian8 onlayer characters
 
-            show laki at posisi_kanan onlayer characters
+            show s3 at posisi_kanan onlayer characters
 
             p "Kadang benda yang sederhana justru menyimpan banyak cerita."
 
-            hide laki onlayer characters
+            hide s3 onlayer characters
 
             n "Rian membalik jam tangan itu."
 
@@ -995,47 +1088,47 @@ label bab_3:
 
             $ memory += 1
 
-            show boti at posisi_kiri onlayer characters
+            show rian1 at posisi_kiri onlayer characters
 
             r "Tulisan ini..."
 
-            hide boti onlayer characters
+            hide rian1 onlayer characters
 
             n "Rian tidak bisa mengingat kapan terakhir kali melihat jam tangan tersebut."
 
     n "Pak Seno memperhatikan Rian dari kejauhan."
 
-    show laki at posisi_kanan onlayer characters
+    show s2 at posisi_kanan onlayer characters
 
     p "Menemukan sesuatu yang menarik?"
 
-    hide laki onlayer characters
+    hide s2 onlayer characters
 
-    show boti at posisi_kiri onlayer characters
+    show rian1 at posisi_kiri onlayer characters
 
     r "Bapak sebenarnya tahu semua benda ini?"
 
-    hide boti onlayer characters
+    hide rian1 onlayer characters
 
-    show laki at posisi_kanan onlayer characters
+    show s2 at posisi_kanan onlayer characters
 
     p "Saya hanya menjaga apa yang tertinggal."
 
-    hide laki onlayer characters
+    hide s2 onlayer characters
 
-    show boti at posisi_kiri onlayer characters
+    show rian6 at posisi_kiri onlayer characters
 
     r "Apa maksudnya sesuatu yang tertinggal?"
 
-    hide boti onlayer characters
+    hide rian6 onlayer characters
 
-    show laki at posisi_kanan onlayer characters
+    show s2 at posisi_kanan onlayer characters
 
     p "Tidak semua penumpang datang ke sini dengan membawa barang."
 
     p "Ada yang membawa penyesalan, ada yang membawa harapan, dan ada juga yang membawa sesuatu yang belum sempat diselesaikan."
 
-    hide laki onlayer characters
+    hide s2 onlayer characters
 
     n "Rian terdiam."
 
@@ -1048,65 +1141,65 @@ label bab_3:
             $ honesty += 1
             $ father_bond += 1
 
-            show boti at posisi_kiri onlayer characters
+            show rian1 at posisi_kiri onlayer characters
 
             r "Sebenarnya kontrak kerja saya nggak diperpanjang, Pak."
 
             r "Saya cuma belum berani bilang ke Ibu."
 
-            hide boti onlayer characters
+            hide rian1 onlayer characters
 
-            show laki at posisi_kanan onlayer characters
+            show s7 at posisi_kanan onlayer characters
 
             p "Kenapa harus takut mengatakan sesuatu yang memang terjadi?"
 
-            hide laki onlayer characters
+            hide s7 onlayer characters
 
-            show boti at posisi_kiri onlayer characters
+            show rian6 at posisi_kiri onlayer characters
 
             r "Saya nggak mau mengecewakan mereka."
 
-            hide boti onlayer characters
+            hide rian6 onlayer characters
 
-            show laki at posisi_kanan onlayer characters
+            show s7 at posisi_kanan onlayer characters
 
             p "Terkadang kita terlalu sibuk menjaga harapan orang lain sampai lupa memahami diri sendiri."
 
-            hide laki onlayer characters
+            hide s7 onlayer characters
 
         "Mengatakan bahwa semuanya baik-baik saja.":
 
-            show boti at posisi_kiri onlayer characters
+            show rian1 at posisi_kiri onlayer characters
 
             r "Nggak ada masalah, Pak. Semuanya masih bisa saya atasi."
 
-            hide boti onlayer characters
+            hide rian1 onlayer characters
 
-            show laki at posisi_kanan onlayer characters
+            show s5 at posisi_kanan onlayer characters
 
             p "Begitu, ya."
 
             p "Semoga memang begitu."
 
-            hide laki onlayer characters
+            hide s5 onlayer characters
 
             call game_over("Rian kembali berpura-pura bahwa semuanya baik-baik saja. Ia memilih menyembunyikan kenyataan tentang pekerjaannya, bahkan ketika diberi kesempatan untuk jujur. Pak Seno tidak memaksanya bercerita, tetapi Rian kehilangan kesempatan untuk memahami apa yang sebenarnya ia hindari.")
 
         "Bertanya mengapa Pak Seno selalu membicarakan masa lalu.":
 
-            show boti at posisi_kiri onlayer characters
+            show rian6 at posisi_kiri onlayer characters
 
             r "Kenapa Bapak selalu membicarakan hal-hal seperti ini?"
 
-            hide boti onlayer characters
+            hide rian6 onlayer characters
 
-            show laki at posisi_kanan onlayer characters
+            show s2 at posisi_kanan onlayer characters
 
             p "Karena banyak orang datang ke sini dengan pertanyaan yang sama."
 
             p "Dan sebagian besar dari mereka sebenarnya sudah tahu jawabannya."
 
-            hide laki onlayer characters
+            hide s2 onlayer characters
 
     n "Tiba-tiba, lampu di sepanjang peron berkedip."
 
@@ -1114,41 +1207,41 @@ label bab_3:
 
     n "\"Penumpang dengan tiket nomor satu, silakan bersiap.\""
 
-    show boti at posisi_kiri onlayer characters
+    show bejor at posisi_kiri onlayer characters
 
     r "Tiket nomor satu?"
 
-    hide boti onlayer characters
+    hide bejor onlayer characters
 
     n "Rian memeriksa tiket karton yang dipegangnya."
 
     n "Angka 01 di bagian belakang tiket terlihat semakin jelas."
 
-    show laki at posisi_kanan onlayer characters
+    show s2 at posisi_kanan onlayer characters
 
     p "Sepertinya giliran Mas sudah tiba."
 
-    hide laki onlayer characters
+    hide s2 onlayer characters
 
-    show boti at posisi_kiri onlayer characters
+    show rian1 at posisi_kiri onlayer characters
 
     r "Pak, sebelum saya pergi, saya mau tanya sesuatu."
 
-    hide boti onlayer characters
+    hide rian1 onlayer characters
 
-    show laki at posisi_kanan onlayer characters
+    show s7 at posisi_kanan onlayer characters
 
     p "Silakan."
 
-    hide laki onlayer characters
+    hide s7 onlayer characters
 
-    show boti at posisi_kiri onlayer characters
+    show rian1 at posisi_kiri onlayer characters
 
     r "Apa saya bisa benar-benar pulang dari tempat ini?"
 
-    hide boti onlayer characters
+    hide rian1 onlayer characters
 
-    show laki at posisi_kanan onlayer characters
+    show s7 at posisi_kanan onlayer characters
 
     p "Itu tergantung pada apa yang ingin Mas temukan."
 
@@ -1156,7 +1249,7 @@ label bab_3:
 
     p "Cobalah mengingat alasan Mas ingin kembali."
 
-    hide laki onlayer characters
+    hide s7 onlayer characters
 
     n "Dari kejauhan, suara kereta mulai terdengar."
 
@@ -1164,13 +1257,13 @@ label bab_3:
 
     n "Rian berdiri sambil menggenggam tiketnya."
 
-    show boti at posisi_kiri onlayer characters
+    show bejor at posisi_kiri onlayer characters
 
     r "Baiklah..."
 
     r "Apa pun yang terjadi, saya harus tahu jawabannya."
 
-    hide boti onlayer characters
+    hide bejor onlayer characters
 
     n "Sebuah kereta berhenti tepat di depan peron."
 
@@ -1203,25 +1296,25 @@ label bab_4:
 
     n "Hanya hamparan gelap dengan cahaya kecil yang sesekali melintas."
 
-    show boti at posisi_kiri onlayer characters
+    show rian1 at posisi_kiri onlayer characters
 
     r "Kereta macam apa ini..."
 
     r "Dari tadi nggak kelihatan apa-apa di luar."
 
-    hide boti onlayer characters
+    hide rian1 onlayer characters
 
     n "Rian kembali memeriksa tiket yang berada di tangannya."
 
     n "Angka 01 masih tercetak jelas di bagian belakang."
 
-    show boti at posisi_kiri onlayer characters
+    show bejor at posisi_kiri onlayer characters
 
     r "Peron satu, tiket satu..."
 
     r "Sebenarnya perjalanan ini mau membawaku ke mana?"
 
-    hide boti onlayer characters
+    hide bejor onlayer characters
 
     n "Tiba-tiba, lampu di dalam gerbong berkedip."
 
@@ -1233,11 +1326,11 @@ label bab_4:
 
     n "Sebuah amplop cokelat tergeletak di atas kursi kosong."
 
-    show boti at posisi_kiri onlayer characters
+    show rian9 at posisi_kiri onlayer characters
 
     r "Amplop?"
 
-    hide boti onlayer characters
+    hide rian9 onlayer characters
 
     n "Rian mengambil amplop tersebut."
 
@@ -1261,11 +1354,11 @@ label bab_4:
 
             n "Rian terdiam."
 
-            show boti at posisi_kiri onlayer characters
+            show rian10 at posisi_kiri onlayer characters
 
             r "Tulisan Ibu..."
 
-            hide boti onlayer characters
+            hide rian10 onlayer characters
 
             $ mother_bond += 1
 
@@ -1273,13 +1366,13 @@ label bab_4:
 
             n "Rian memperhatikan amplop tersebut beberapa saat."
 
-            show boti at posisi_kiri onlayer characters
+            show rian6 at posisi_kiri onlayer characters
 
             r "Aku nggak tahu ini dari siapa."
 
             r "Lebih baik kusimpan dulu."
 
-            hide boti onlayer characters
+            hide rian6 onlayer characters
 
             n "Ia memasukkan amplop itu ke dalam tas."
 
@@ -1289,11 +1382,11 @@ label bab_4:
 
             n "Namun, tidak ada seorang pun yang terlihat."
 
-            show boti at posisi_kiri onlayer characters
+            show rian4 at posisi_kiri onlayer characters
 
             r "Kosong semua?"
 
-            hide boti onlayer characters
+            hide rian4 onlayer characters
 
             n "Ketika kembali ke kursinya, Rian menyadari sebuah amplop cokelat tergeletak di sana."
 
@@ -1309,11 +1402,11 @@ label bab_4:
 
     n "Kegelapan mulai digantikan oleh pemandangan sebuah rumah sederhana."
 
-    show boti at posisi_kiri onlayer characters
+    show rian1 at posisi_kiri onlayer characters
 
     r "Rumah...?"
 
-    hide boti onlayer characters
+    hide rian1 onlayer characters
 
     n "Rian mendekatkan wajahnya ke jendela."
 
@@ -1341,11 +1434,11 @@ label bab_4:
 
     n "Rian membeku."
 
-    show boti at posisi_kiri onlayer characters
+    show rian1 at posisi_kiri onlayer characters
 
     r "Ibu...?"
 
-    hide boti onlayer characters
+    hide rian1 onlayer characters
 
     n "Suara itu terdengar semakin jelas."
 
@@ -1355,21 +1448,21 @@ label bab_4:
 
     n "Ia melihat sosok Ibu berdiri di depan pintu rumah."
 
-    show boti at posisi_kiri onlayer characters
+    show rian4 at posisi_kiri onlayer characters
 
     r "Bu..."
 
-    hide boti onlayer characters
+    hide rian4 onlayer characters
 
     n "Rian mencoba membuka pintu gerbong."
 
     n "Namun, pintu itu tidak bergerak."
 
-    show boti at posisi_kiri onlayer characters
+    show rian1 at posisi_kiri onlayer characters
 
     r "Tunggu! Bu!"
 
-    hide boti onlayer characters
+    hide rian1 onlayer characters
 
     n "Kereta kembali bergerak semakin cepat."
 
@@ -1383,13 +1476,13 @@ label bab_4:
 
     n "Rian duduk dengan napas yang tidak teratur."
 
-    show boti at posisi_kiri onlayer characters
+    show rian9 at posisi_kiri onlayer characters
 
     r "Kenapa..."
 
     r "Kenapa aku nggak bisa turun?"
 
-    hide boti onlayer characters
+    hide rian9 onlayer characters
 
     n "Tiba-tiba terdengar suara dari pengeras suara gerbong."
 
@@ -1403,21 +1496,25 @@ label bab_4:
 
     n "Di kursi seberang Rian, kini duduk Gadis Payung Merah."
 
-    show boti at posisi_kiri onlayer characters
+    show rian9 at posisi_kiri onlayer characters
 
     r "Kamu lagi?"
 
-    hide boti onlayer characters
+    hide rian9 onlayer characters
 
+    show gp05 at posisi_kanan onlayer characters
     g "Sepertinya kamu sudah melihat sesuatu."
+    hide gp05 onlayer characters
 
-    show boti at posisi_kiri onlayer characters
+    show rian1 at posisi_kiri onlayer characters
 
     r "Itu rumahku. Aku melihat Ibu."
 
-    hide boti onlayer characters
+    hide rian1 onlayer characters
 
+    show gp05 at posisi_kanan onlayer characters
     g "Lalu kenapa kamu tidak bisa turun?"
+    hide gp05 onlayer characters
 
     menu:
 
@@ -1426,39 +1523,45 @@ label bab_4:
             $ honesty += 1
             $ mother_bond += 1
 
-            show boti at posisi_kiri onlayer characters
+            show rian6 at posisi_kiri onlayer characters
 
             r "Aku memang ingin pulang."
 
             r "Tapi aku nggak tahu bagaimana caranya keluar dari tempat ini."
 
-            hide boti onlayer characters
+            hide rian6 onlayer characters
 
+            show gp06 at posisi_kanan onlayer characters
             g "Mungkin karena kamu belum tahu apa yang sebenarnya ingin kamu selesaikan."
+            hide gp06 onlayer characters
 
         "Aku masih punya urusan yang belum selesai.":
 
             $ memory += 1
 
-            show boti at posisi_kiri onlayer characters
+            show rian1 at posisi_kiri onlayer characters
 
             r "Masih ada banyak hal yang harus aku selesaikan."
 
             r "Aku belum bisa pulang begitu saja."
 
-            hide boti onlayer characters
+            hide rian1 onlayer characters
 
+            show gp06 at posisi_kanan onlayer characters
             g "Apa semuanya memang harus selesai sebelum kamu kembali?"
+            hide gp06 onlayer characters
 
         "Aku tidak ingin membicarakannya.":
 
-            show boti at posisi_kiri onlayer characters
+            show rian1 at posisi_kiri onlayer characters
 
             r "Aku nggak mau membahasnya."
 
-            hide boti onlayer characters
+            hide rian1 onlayer characters
 
+            show gp07 at posisi_kanan onlayer characters
             g "Baiklah."
+            hide gp07 onlayer characters
 
             n "Gadis itu mengalihkan pandangannya ke arah jendela."
 
@@ -1466,31 +1569,41 @@ label bab_4:
 
     n "Gadis Payung Merah kemudian berdiri."
 
+    show gp10 at posisi_kanan onlayer characters
     g "Kita sebentar lagi sampai."
+    hide gp10 onlayer characters
 
-    show boti at posisi_kiri onlayer characters
+    show rian4 at posisi_kiri onlayer characters
 
     r "Sampai di mana?"
 
-    hide boti onlayer characters
+    hide rian4 onlayer characters
 
+    show gp10 at posisi_kanan onlayer characters
     g "Tempat yang mungkin selama ini kamu hindari."
+    hide gp10 onlayer characters
 
     n "Gadis itu berjalan menuju pintu gerbong."
 
     n "Sebelum keluar, ia berhenti sejenak."
 
+    show gp05 at posisi_kanan onlayer characters
     g "Rian."
+    hide gp05 onlayer characters
 
-    show boti at posisi_kiri onlayer characters
+    show rian1 at posisi_kiri onlayer characters
 
     r "Ya?"
 
-    hide boti onlayer characters
+    hide rian1 onlayer characters
 
+    show gp06 at posisi_kanan onlayer characters
     g "Tidak semua orang yang pulang harus membawa keberhasilan."
+    hide gp06 onlayer characters
 
+    show gp06 at posisi_kanan onlayer characters
     g "Terkadang, pulang adalah cara seseorang belajar menerima dirinya sendiri."
+    hide gp06 onlayer characters
 
     n "Pintu gerbong terbuka."
 
@@ -1536,23 +1649,23 @@ label bab_5:
 
     n "Berbeda dengan Stasiun 0, tempat ini terlihat lebih hidup. Lampu-lampu kuning menerangi bangku kayu, sementara beberapa daun kering berserakan di sepanjang peron."
 
-    show boti at posisi_kiri onlayer characters
+    show rian9 at posisi_kiri onlayer characters
 
     r "Stasiun Kenangan..."
 
     r "Tempat apalagi ini?"
 
-    hide boti onlayer characters
+    hide rian9 onlayer characters
 
     n "Rian mengamati papan nama stasiun. Di bawah tulisan tersebut terdapat sebuah kalimat kecil."
 
     n "'Tidak semua yang tertinggal harus dilupakan.'"
 
-    show boti at posisi_kiri onlayer characters
+    show rian6 at posisi_kiri onlayer characters
 
     r "Apa maksudnya?"
 
-    hide boti onlayer characters
+    hide rian6 onlayer characters
 
     n "Di dekat bangku kayu, Rian melihat sebuah kotak kecil yang diletakkan di atas meja."
 
@@ -1566,13 +1679,13 @@ label bab_5:
 
             n "Di dalamnya terdapat beberapa benda lama. Sebuah mobil-mobilan kecil, foto keluarga, dan kartu ucapan ulang tahun."
 
-            show boti at posisi_kiri onlayer characters
+            show rian1 at posisi_kiri onlayer characters
 
             r "Tunggu..."
 
             r "Aku ingat benda-benda ini."
 
-            hide boti onlayer characters
+            hide rian1 onlayer characters
 
             if melihat_foto:
 
@@ -1600,13 +1713,13 @@ label bab_5:
 
             n "Suasana stasiun terasa begitu tenang. Tidak ada pengumuman keberangkatan, tidak ada suara kendaraan, hanya angin yang berembus pelan."
 
-            show boti at posisi_kiri onlayer characters
+            show rian9 at posisi_kiri onlayer characters
 
             r "Aneh..."
 
             r "Kenapa tempat ini terasa familiar?"
 
-            hide boti onlayer characters
+            hide rian9 onlayer characters
 
             $ memory += 1
 
@@ -1618,69 +1731,69 @@ label bab_5:
 
             n "Salah satu foto memperlihatkan seorang anak laki-laki sedang memegang piala kecil."
 
-            show boti at posisi_kiri onlayer characters
+            show rian8 at posisi_kiri onlayer characters
 
             r "Itu..."
 
             r "Foto waktu aku masih sekolah."
 
-            hide boti onlayer characters
+            hide rian8 onlayer characters
 
             $ memory += 1
 
     n "Tiba-tiba terdengar suara langkah kaki dari belakang."
 
-    show laki at posisi_kanan onlayer characters
+    show s6 at posisi_kanan onlayer characters
 
     p "Akhirnya sampai juga, Mas."
 
-    hide laki onlayer characters
+    hide s6 onlayer characters
 
-    show boti at posisi_kiri onlayer characters
+    show rian6 at posisi_kiri onlayer characters
 
     r "Pak Seno?"
 
     r "Bapak sebenarnya siapa, sih? Kenapa selalu muncul di tempat seperti ini?"
 
-    hide boti onlayer characters
+    hide rian6 onlayer characters
 
-    show laki at posisi_kanan onlayer characters
+    show s2 at posisi_kanan onlayer characters
 
     p "Saya hanya petugas yang memastikan setiap penumpang menemukan jalannya."
 
-    hide laki onlayer characters
+    hide s2 onlayer characters
 
-    show boti at posisi_kiri onlayer characters
+    show rian1 at posisi_kiri onlayer characters
 
     r "Jalan menuju mana?"
 
-    hide boti onlayer characters
+    hide rian1 onlayer characters
 
-    show laki at posisi_kanan onlayer characters
+    show s2 at posisi_kanan onlayer characters
 
     p "Itu tergantung pada apa yang ingin Mas temukan."
 
     p "Ada orang yang mencari tempat untuk dituju. Ada juga yang sebenarnya hanya ingin memperbaiki sesuatu yang pernah ditinggalkan."
 
-    hide laki onlayer characters
+    hide s2 onlayer characters
 
     n "Pak Seno kemudian menunjuk sebuah papan pengumuman di dekat lorong."
 
-    show laki at posisi_kanan onlayer characters
+    show s7 at posisi_kanan onlayer characters
 
     p "Coba Mas lihat papan itu."
 
-    hide laki onlayer characters
+    hide s7 onlayer characters
 
     n "Rian mendekati papan pengumuman tersebut. Di sana terdapat beberapa lembar kertas dengan tulisan tangan yang berbeda-beda."
 
     n "Salah satu tulisan tampak sangat familiar."
 
-    show boti at posisi_kiri onlayer characters
+    show rian1 at posisi_kiri onlayer characters
 
     r "Tulisan ini..."
 
-    hide boti onlayer characters
+    hide rian1 onlayer characters
 
     n "'Nak, kalau sudah selesai dengan urusanmu, rumah selalu punya tempat untukmu.'"
 
@@ -1688,27 +1801,27 @@ label bab_5:
 
     if mother_bond >= 2:
 
-        show boti at posisi_kiri onlayer characters
+        show rian6 at posisi_kiri onlayer characters
 
         r "Ibu..."
 
         r "Kenapa aku baru sadar kalau selama ini Ibu cuma ingin aku pulang?"
 
-        hide boti onlayer characters
+        hide rian6 onlayer characters
 
     else:
 
-        show boti at posisi_kiri onlayer characters
+        show rian1 at posisi_kiri onlayer characters
 
         r "Siapa yang menulis ini?"
 
-        hide boti onlayer characters
+        hide rian1 onlayer characters
 
-    show laki at posisi_kanan onlayer characters
+    show s2 at posisi_kanan onlayer characters
 
     p "Ada sesuatu yang ingin Mas sampaikan kepada seseorang?"
 
-    hide laki onlayer characters
+    hide s2 onlayer characters
 
     menu:
 
@@ -1717,57 +1830,57 @@ label bab_5:
             $ honesty += 1
             $ mother_bond += 2
 
-            show boti at posisi_kiri onlayer characters
+            show rian3 at posisi_kiri onlayer characters
 
             r "Aku terlalu sibuk memikirkan pekerjaan sampai lupa ada seseorang yang menunggu di rumah."
 
             r "Bahkan ketika Ibu cuma ingin tahu kabarku, aku malah membentaknya."
 
-            hide boti onlayer characters
+            hide rian3 onlayer characters
 
-            show laki at posisi_kanan onlayer characters
+            show s7 at posisi_kanan onlayer characters
 
             p "Kalau begitu, Mas sudah tahu apa yang harus dilakukan."
 
-            hide laki onlayer characters
+            hide s7 onlayer characters
 
         "Aku ingin tahu kenapa aku bisa berada di tempat ini.":
 
             $ memory += 1
 
-            show boti at posisi_kiri onlayer characters
+            show rian6 at posisi_kiri onlayer characters
 
             r "Aku bahkan nggak ingat bagaimana caranya sampai di sini."
 
             r "Apa semua ini cuma mimpi?"
 
-            hide boti onlayer characters
+            hide rian6 onlayer characters
 
-            show laki at posisi_kanan onlayer characters
+            show s7 at posisi_kanan onlayer characters
 
             p "Terkadang, pertanyaan yang paling sulit bukan tentang bagaimana kita sampai di suatu tempat."
 
             p "Melainkan kenapa kita terus berada di sana."
 
-            hide laki onlayer characters
+            hide s7 onlayer characters
 
         "Tidak ada. Aku cuma ingin segera pulang.":
 
             $ honesty += 1
 
-            show boti at posisi_kiri onlayer characters
+            show rian1 at posisi_kiri onlayer characters
 
             r "Aku cuma ingin semuanya selesai."
 
-            hide boti onlayer characters
+            hide rian1 onlayer characters
 
-            show laki at posisi_kanan onlayer characters
+            show s7 at posisi_kanan onlayer characters
 
             p "Pulang bukan berarti semua masalah langsung selesai, Mas."
 
             p "Tapi setidaknya, Mas tidak harus menghadapinya sendirian."
 
-            hide laki onlayer characters
+            hide s7 onlayer characters
 
     n "Tiba-tiba terdengar suara perempuan dari pengeras suara stasiun."
 
@@ -1777,11 +1890,11 @@ label bab_5:
 
     n "Rian langsung terdiam."
 
-    show boti at posisi_kiri onlayer characters
+    show rian6 at posisi_kiri onlayer characters
 
     r "Ibu?"
 
-    hide boti onlayer characters
+    hide rian6 onlayer characters
 
     i "Kalau kamu mendengar suara Ibu, berarti kamu masih ingat jalan pulang."
 
@@ -1791,33 +1904,37 @@ label bab_5:
 
     i "Ibu cuma ingin kamu pulang dalam keadaan baik."
 
-    show boti at posisi_kiri onlayer characters
+    show rian1 at posisi_kiri onlayer characters
 
     r "Bu, tunggu!"
 
     r "Rian mau pulang, Bu..."
 
-    hide boti onlayer characters
+    hide rian1 onlayer characters
 
     n "Rian berlari menuju pengeras suara, tetapi suaranya telah menghilang."
 
     n "Di tengah keheningan, Gadis Payung Merah muncul dari ujung peron."
 
-    show boti at posisi_kiri onlayer characters
+    show rian1 at posisi_kiri onlayer characters
 
     r "Kamu lagi..."
 
-    hide boti onlayer characters
+    hide rian1 onlayer characters
 
+    show gp05 at posisi_kanan onlayer characters
     g "Kali ini kamu mendengarnya, kan?"
+    hide gp05 onlayer characters
 
-    show boti at posisi_kiri onlayer characters
+    show rian1 at posisi_kiri onlayer characters
 
     r "Itu suara ibuku."
 
-    hide boti onlayer characters
+    hide rian1 onlayer characters
 
+    show gp05 at posisi_kanan onlayer characters
     g "Lalu, apa yang ingin kamu katakan kepadanya?"
+    hide gp05 onlayer characters
 
     menu:
 
@@ -1826,39 +1943,47 @@ label bab_5:
             $ honesty += 1
             $ mother_bond += 1
 
-            show boti at posisi_kiri onlayer characters
+            show rian6 at posisi_kiri onlayer characters
 
             r "Aku nggak tahu apakah semuanya masih bisa diperbaiki."
 
             r "Tapi aku ingin mencoba."
 
-            hide boti onlayer characters
+            hide rian6 onlayer characters
 
+            show gp06 at posisi_kanan onlayer characters
             g "Kalau begitu, jangan terus menunda."
+            hide gp06 onlayer characters
 
         "Aku belum siap menghadapi semuanya.":
 
             $ memory += 1
 
-            show boti at posisi_kiri onlayer characters
+            show rian1 at posisi_kiri onlayer characters
 
             r "Aku takut kalau ternyata semuanya sudah terlambat."
 
-            hide boti onlayer characters
+            hide rian1 onlayer characters
 
+            show gp06 at posisi_kanan onlayer characters
             g "Rasa takut tidak akan membuat waktu berhenti."
+            hide gp06 onlayer characters
 
+            show gp05 at posisi_kanan onlayer characters
             g "Tapi kamu masih bisa menentukan apa yang akan kamu lakukan setelah ini."
+            hide gp05 onlayer characters
 
         "Aku tidak tahu harus berkata apa.":
 
-            show boti at posisi_kiri onlayer characters
+            show rian6 at posisi_kiri onlayer characters
 
             r "Aku benar-benar nggak tahu."
 
-            hide boti onlayer characters
+            hide rian6 onlayer characters
 
+            show gp04 at posisi_kanan onlayer characters
             g "Tidak apa-apa. Setidaknya sekarang kamu mulai mendengarkan."
+            hide gp04 onlayer characters
 
     n "Gadis itu menunjuk sebuah pintu besar di ujung peron."
 
@@ -1866,25 +1991,33 @@ label bab_5:
 
     n "'PERON TERAKHIR — TEMPAT MENENTUKAN TUJUAN'"
 
-    show boti at posisi_kiri onlayer characters
+    show rian1 at posisi_kiri onlayer characters
 
     r "Peron terakhir?"
 
-    hide boti onlayer characters
+    hide rian1 onlayer characters
 
+    show gp04 at posisi_kanan onlayer characters
     g "Perjalananmu hampir selesai, Rian."
+    hide gp04 onlayer characters
 
+    show gp12 at posisi_kanan onlayer characters
     g "Tapi sebelum itu, ada satu hal yang harus kamu ingat."
+    hide gp12 onlayer characters
 
-    show boti at posisi_kiri onlayer characters
+    show rian1 at posisi_kiri onlayer characters
 
     r "Apa?"
 
-    hide boti onlayer characters
+    hide rian1 onlayer characters
 
+    show gp12 at posisi_kanan onlayer characters
     g "Kamu tidak harus membawa pulang semua keberhasilanmu."
+    hide gp12 onlayer characters
 
+    show gp05 at posisi_kanan onlayer characters
     g "Terkadang, cukup pulang sebagai dirimu sendiri."
+    hide gp05 onlayer characters
 
     n "Rian menunduk. Tangannya menggenggam erat pegangan koper hitam."
 
@@ -1914,21 +2047,21 @@ label bab_6:
 
     n "Hanya ada satu kereta yang berhenti tepat di hadapannya."
 
-    show boti at posisi_kiri onlayer characters
+    show rian9 at posisi_kiri onlayer characters
 
     r "Jadi... ini peron terakhir?"
 
-    hide boti onlayer characters
+    hide rian9 onlayer characters
 
     n "Rian memperhatikan kereta tersebut. Pada bagian depan gerbong terdapat tulisan kecil."
 
     n "'TUJUAN: RUMAH'"
 
-    show boti at posisi_kiri onlayer characters
+    show rian1 at posisi_kiri onlayer characters
 
     r "Rumah..."
 
-    hide boti onlayer characters
+    hide rian1 onlayer characters
 
     n "Di dekat pintu kereta, terdapat sebuah meja kecil dengan tiga benda di atasnya."
 
@@ -1960,11 +2093,11 @@ label bab_6:
 
                 n "'Kalau ada waktu, telepon Ibu, ya.'"
 
-            show boti at posisi_kiri onlayer characters
+            show rian6 at posisi_kiri onlayer characters
 
             r "Aku bahkan nggak pernah membalas pesan-pesan Ibu..."
 
-            hide boti onlayer characters
+            hide rian6 onlayer characters
 
             $ honesty += 1
 
@@ -1974,7 +2107,7 @@ label bab_6:
 
             n "Jarumnya berhenti tepat pada pukul dua belas."
 
-            show boti at posisi_kiri onlayer characters
+            show rian8 at posisi_kiri onlayer characters
 
             r "Jam ini..."
 
@@ -1982,7 +2115,7 @@ label bab_6:
 
             r "Seolah-olah ada sesuatu yang harus aku kejar."
 
-            hide boti onlayer characters
+            hide rian8 onlayer characters
 
             n "Rian memasang kembali jam tangan itu."
 
@@ -1998,34 +2131,34 @@ label bab_6:
 
             n "Wajahnya terlihat bahagia, tanpa memikirkan pekerjaan atau masa depan."
 
-            show boti at posisi_kiri onlayer characters
+            show rian4 at posisi_kiri onlayer characters
 
             r "Dulu semuanya terasa sederhana."
 
             r "Aku cuma perlu pulang ke rumah untuk merasa cukup."
 
-            hide boti onlayer characters
+            hide rian4 onlayer characters
 
             $ mother_bond += 1
             $ father_bond += 1
 
     n "Tiba-tiba terdengar suara langkah kaki dari belakang."
 
-    show laki at posisi_kanan onlayer characters
+    show s1 at posisi_kanan onlayer characters
 
     p "Sudah menemukan tujuanmu, Mas?"
 
-    hide laki onlayer characters
+    hide s1 onlayer characters
 
-    show boti at posisi_kiri onlayer characters
+    show rian1 at posisi_kiri onlayer characters
 
     r "Pak Seno..."
 
     r "Bapak masih belum mau menjelaskan sebenarnya tempat ini apa?"
 
-    hide boti onlayer characters
+    hide rian1 onlayer characters
 
-    show laki at posisi_kanan onlayer characters
+    show s7 at posisi_kanan onlayer characters
 
     p "Mungkin karena Mas sendiri belum siap mendengar jawabannya."
 
@@ -2033,23 +2166,23 @@ label bab_6:
 
     p "Tapi pernahkah Mas bertanya apa yang sudah Mas tinggalkan?"
 
-    hide laki onlayer characters
+    hide s7 onlayer characters
 
-    show boti at posisi_kiri onlayer characters
+    show rian3 at posisi_kiri onlayer characters
 
     r "Aku cuma ingin berhasil, Pak."
 
     r "Aku ingin membuktikan kalau semua pengorbananku selama ini nggak sia-sia."
 
-    hide boti onlayer characters
+    hide rian3 onlayer characters
 
-    show laki at posisi_kanan onlayer characters
+    show s7 at posisi_kanan onlayer characters
 
     p "Tidak ada yang salah dengan keinginan untuk berhasil."
 
     p "Namun, jangan sampai Mas kehilangan alasan kenapa dulu Mas memulai semuanya."
 
-    hide laki onlayer characters
+    hide s7 onlayer characters
 
     n "Rian terdiam."
 
@@ -2057,15 +2190,15 @@ label bab_6:
 
     n "Ia mengingat telepon dari ibunya, koper yang disiapkan terburu-buru, dan perjalanan malam yang tidak pernah benar-benar ia selesaikan."
 
-    show boti at posisi_kiri onlayer characters
+    show rian6 at posisi_kiri onlayer characters
 
     r "Jadi... malam itu..."
 
-    hide boti onlayer characters
+    hide rian6 onlayer characters
 
     p "Mas masih ingat?"
 
-    show boti at posisi_kiri onlayer characters
+    show rian1 at posisi_kiri onlayer characters
 
     r "Aku kehilangan pekerjaan."
 
@@ -2073,35 +2206,41 @@ label bab_6:
 
     r "Aku bahkan sampai marah kepada Ibu hanya karena beliau menanyakan kapan aku pulang."
 
-    hide boti onlayer characters
+    hide rian1 onlayer characters
 
     n "Pak Seno tidak langsung menjawab."
 
     n "Ia hanya memandang kereta yang sejak tadi menunggu."
 
-    show laki at posisi_kanan onlayer characters
+    show s5 at posisi_kanan onlayer characters
 
     p "Kadang, yang membuat perjalanan terasa jauh bukan jaraknya."
 
     p "Melainkan hal-hal yang tidak berani kita hadapi."
 
-    hide laki onlayer characters
+    hide s5 onlayer characters
 
     n "Tiba-tiba suara perempuan terdengar dari arah pintu kereta."
 
+    show gp12 at posisi_kanan onlayer characters
     g "Rian."
+    hide gp12 onlayer characters
 
     n "Gadis Payung Merah berdiri di dekat pintu gerbong."
 
-    show boti at posisi_kiri onlayer characters
+    show rian4 at posisi_kiri onlayer characters
 
     r "Kamu..."
 
-    hide boti onlayer characters
+    hide rian4 onlayer characters
 
+    show gp12 at posisi_kanan onlayer characters
     g "Kamu sudah sampai sejauh ini."
+    hide gp12 onlayer characters
 
+    show gp05 at posisi_kanan onlayer characters
     g "Sekarang, kamu harus menentukan sendiri ke mana kamu akan melangkah."
+    hide gp05 onlayer characters
 
     n "Rian melihat ke arah kereta. Kemudian ia kembali menatap Pak Seno."
 
@@ -2114,7 +2253,7 @@ label bab_6:
 
             n "Rian menarik napas panjang."
 
-            show boti at posisi_kiri onlayer characters
+            show rian6 at posisi_kiri onlayer characters
 
             r "Aku mau pulang."
 
@@ -2122,13 +2261,13 @@ label bab_6:
 
             r "Tapi aku nggak mau terus-terusan lari."
 
-            hide boti onlayer characters
+            hide rian6 onlayer characters
 
-            show laki at posisi_kanan onlayer characters
+            show s2 at posisi_kanan onlayer characters
 
             p "Kalau begitu, silakan naik, Mas."
 
-            hide laki onlayer characters
+            hide s2 onlayer characters
 
             $ keputusan_akhir = "pulang"
 
@@ -2136,7 +2275,7 @@ label bab_6:
 
             $ memory += 1
 
-            show boti at posisi_kiri onlayer characters
+            show rian4 at posisi_kiri onlayer characters
 
             r "Tunggu."
 
@@ -2144,17 +2283,21 @@ label bab_6:
 
             r "Apakah semua ini benar-benar terjadi?"
 
-            hide boti onlayer characters
+            hide rian4 onlayer characters
 
+            show gp05 at posisi_kanan onlayer characters
             g "Tidak semua hal harus kamu pahami sekarang."
+            hide gp05 onlayer characters
 
+            show gp06 at posisi_kanan onlayer characters
             g "Yang terpenting adalah apa yang akan kamu lakukan setelah mengingat semuanya."
+            hide gp06 onlayer characters
 
-            show boti at posisi_kiri onlayer characters
+            show rian1 at posisi_kiri onlayer characters
 
             r "Aku mengerti..."
 
-            hide boti onlayer characters
+            hide rian1 onlayer characters
 
             $ keputusan_akhir = "memahami"
 
@@ -2162,17 +2305,21 @@ label bab_6:
 
             $ honesty += 1
 
-            show boti at posisi_kiri onlayer characters
+            show rian3 at posisi_kiri onlayer characters
 
             r "Aku belum siap."
 
             r "Aku masih takut menghadapi semuanya."
 
-            hide boti onlayer characters
+            hide rian3 onlayer characters
 
+            show gp06 at posisi_kanan onlayer characters
             g "Tidak apa-apa merasa takut, Rian."
+            hide gp06 onlayer characters
 
+            show gp06 at posisi_kanan onlayer characters
             g "Tapi jangan jadikan rasa takut sebagai alasan untuk terus menghindar."
+            hide gp06 onlayer characters
 
             n "Rian menunduk cukup lama sebelum akhirnya kembali melihat kereta."
 
@@ -2188,17 +2335,17 @@ label bab_6:
 
         n "Sebelum pintu tertutup, ia sempat menoleh ke arah Pak Seno."
 
-        show boti at posisi_kiri onlayer characters
+        show rian2 at posisi_kiri onlayer characters
 
         r "Terima kasih, Pak."
 
-        hide boti onlayer characters
+        hide rian2 onlayer characters
 
-        show laki at posisi_kanan onlayer characters
+        show s2 at posisi_kanan onlayer characters
 
         p "Hati-hati di perjalanan, Mas."
 
-        hide laki onlayer characters
+        hide s2 onlayer characters
 
     elif keputusan_akhir == "memahami":
 
@@ -2262,11 +2409,11 @@ label bab_7:
 
     n "Hanya sebuah stasiun kecil yang pernah ia lewati dalam perjalanan pulang."
 
-    show boti at posisi_kiri onlayer characters
+    show rian1 at posisi_kiri onlayer characters
 
     r "Akhirnya..."
 
-    hide boti onlayer characters
+    hide rian1 onlayer characters
 
     n "Rian mengambil koper hitamnya dan turun dari kereta."
 
@@ -2286,11 +2433,11 @@ label bab_7:
 
     n "Rumah yang sudah hampir setahun tidak ia kunjungi."
 
-    show boti at posisi_kiri onlayer characters
+    show rian4 at posisi_kiri onlayer characters
 
     r "Rumah..."
 
-    hide boti onlayer characters
+    hide rian4 onlayer characters
 
     n "Tangannya terangkat untuk mengetuk pintu, tetapi ia berhenti sejenak."
 
@@ -2307,13 +2454,13 @@ label bab_7:
 
             n "Rian mengetuk pintu sebanyak tiga kali."
 
-            show boti at posisi_kiri onlayer characters
+            show rian1 at posisi_kiri onlayer characters
 
             r "Bu..."
 
             r "Rian pulang."
 
-            hide boti onlayer characters
+            hide rian1 onlayer characters
 
         "Menunggu di depan rumah beberapa saat.":
 
@@ -2321,11 +2468,11 @@ label bab_7:
 
             n "Ia memperhatikan rumah tersebut cukup lama."
 
-            show boti at posisi_kiri onlayer characters
+            show rian1 at posisi_kiri onlayer characters
 
             r "Sudah lama sekali..."
 
-            hide boti onlayer characters
+            hide rian1 onlayer characters
 
             n "Setelah menarik napas panjang, Rian akhirnya mengetuk pintu."
 
@@ -2337,13 +2484,17 @@ label bab_7:
 
             n "Jarinya sempat berhenti sebelum menekan tombol panggil."
 
-            show boti at posisi_kiri onlayer characters
+            play sound "audio/telepon .mp3"
+
+            show rian6 at posisi_kiri onlayer characters
 
             r "Bu, ini Rian."
 
             r "Rian sudah di depan rumah."
 
-            hide boti onlayer characters
+            hide rian6 onlayer characters
+
+            play sound "audio/telepon_terputus.mp3"
 
             $ mother_bond += 1
 
@@ -2355,11 +2506,11 @@ label bab_7:
 
     hide ibu onlayer characters
 
-    show boti at posisi_kiri onlayer characters
+    show rian1 at posisi_kiri onlayer characters
 
     r "Iya, Bu."
 
-    hide boti onlayer characters
+    hide rian1 onlayer characters
 
     show ibu at posisi_kanan onlayer characters
 
@@ -2367,13 +2518,13 @@ label bab_7:
 
     hide ibu onlayer characters
 
-    show boti at posisi_kiri onlayer characters
+    show rian1 at posisi_kiri onlayer characters
 
     r "Maaf, Bu."
 
     r "Rian terlalu lama pergi."
 
-    hide boti onlayer characters
+    hide rian1 onlayer characters
 
     n "Ibu terdiam sejenak. Matanya memperhatikan wajah Rian, seolah memastikan bahwa anaknya benar-benar berdiri di hadapannya."
 
@@ -2383,11 +2534,11 @@ label bab_7:
 
     hide ibu onlayer characters
 
-    show boti at posisi_kiri onlayer characters
+    show rian1 at posisi_kiri onlayer characters
 
     r "Belum, Bu."
 
-    hide boti onlayer characters
+    hide rian1 onlayer characters
 
     n "Ibu menghela napas kecil."
 
@@ -2399,13 +2550,13 @@ label bab_7:
 
     n "Rian menunduk. Pertanyaan sederhana itu membuatnya teringat pada malam ketika ia justru membentak ibunya melalui telepon."
 
-    show boti at posisi_kiri onlayer characters
+    show rian6 at posisi_kiri onlayer characters
 
     r "Bu..."
 
     r "Rian mau cerita sesuatu."
 
-    hide boti onlayer characters
+    hide rian6 onlayer characters
 
     show ibu at posisi_kanan onlayer characters
 
@@ -2459,13 +2610,13 @@ label ending_1:
 
     n "Untuk pertama kalinya setelah sekian lama, ia menceritakan semuanya."
 
-    show boti at posisi_kiri onlayer characters
+    show rian9 at posisi_kiri onlayer characters
 
     r "Bu, sebenarnya kontrak kerja Rian sudah nggak diperpanjang sejak malam itu."
 
     r "Rian takut pulang karena merasa gagal."
 
-    hide boti onlayer characters
+    hide rian9 onlayer characters
 
     show ibu at posisi_kanan onlayer characters
 
@@ -2475,11 +2626,11 @@ label ending_1:
 
     hide ibu onlayer characters
 
-    show boti at posisi_kiri onlayer characters
+    show rian1 at posisi_kiri onlayer characters
 
     r "Rian cuma nggak mau mengecewakan Ibu."
 
-    hide boti onlayer characters
+    hide rian1 onlayer characters
 
     show ibu at posisi_kanan onlayer characters
 
@@ -2491,13 +2642,13 @@ label ending_1:
 
     n "Ia hanya menunduk dan mendengarkan."
 
-    show boti at posisi_kiri onlayer characters
+    show rian6 at posisi_kiri onlayer characters
 
     r "Maaf, Bu."
 
     r "Mulai sekarang Rian akan lebih sering pulang."
 
-    hide boti onlayer characters
+    hide rian6 onlayer characters
 
     show ibu at posisi_kanan onlayer characters
 
@@ -2536,11 +2687,11 @@ label ending_2:
 
     n "Ada beberapa hal yang masih sulit Rian ungkapkan."
 
-    show boti at posisi_kiri onlayer characters
+    show rian1 at posisi_kiri onlayer characters
 
     r "Bu, Rian belum tahu harus mulai dari mana."
 
-    hide boti onlayer characters
+    hide rian1 onlayer characters
 
     show ibu at posisi_kanan onlayer characters
 
@@ -2556,11 +2707,11 @@ label ending_2:
 
     n "Namun, setidaknya kali ini ia tidak lagi berusaha menyembunyikan semuanya."
 
-    show boti at posisi_kiri onlayer characters
+    show rian1 at posisi_kiri onlayer characters
 
     r "Terima kasih sudah menunggu, Bu."
 
-    hide boti onlayer characters
+    hide rian1 onlayer characters
 
     show ibu at posisi_kanan onlayer characters
 
@@ -2595,13 +2746,13 @@ label ending_3:
 
     n "Di atas meja terdapat foto keluarga yang sejak tadi menarik perhatiannya."
 
-    show boti at posisi_kiri onlayer characters
+    show rian6 at posisi_kiri onlayer characters
 
     r "Aku sudah pulang..."
 
     r "Tapi kenapa rasanya masih ada sesuatu yang belum selesai?"
 
-    hide boti onlayer characters
+    hide rian6 onlayer characters
 
     n "Rian mengambil foto tersebut dan memperhatikannya cukup lama."
 
