@@ -40,7 +40,7 @@ screen main_menu():
 
 
     # Background
-    add "images/background_menu.png":
+    add "images/background_menu.jpeg":
         xysize (config.screen_width, config.screen_height)
 
     # Logo / Judul
@@ -375,8 +375,8 @@ screen choice(items):
                     background "#FFFFFF25"
                     hover_background "#FFFFFF55"
 
-                    text_color "#FFFFFF"
-                    text_hover_color "#FFFFFF"
+                    text_color "#050000"
+                    text_hover_color "#282c53"
 
                     text_size 28
                     text_xalign 0.5
